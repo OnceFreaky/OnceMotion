@@ -1,11 +1,10 @@
-
-<p align="center">
-  <strong>OnceMotion</strong><br>
-  <em>A Professional Text Animation Toolkit for Adobe Premiere Pro</em>
+ <p align="center">
+  **OnceMotion**<br>
+  *Text Animation Plugin for Adobe Premiere Pro*
 </p>
 
 <p align="center">
-  <a href="README.fa.md">🇮🇷 فارسی</a> · <strong>🇬🇧 English</strong>
+  🇬🇧 English · <a href="README.fa.md">🇮🇷 فارسی</a>
 </p>
 
 <p align="center">
@@ -15,191 +14,114 @@
   <img src="https://img.shields.io/badge/Extension-CEP-333333" alt="CEP">
 </p>
 
-# Bring Motion to Your Typography.
-
-OnceMotion is a professional text animation panel for Adobe Premiere Pro. Design custom motion paths, create dynamic text animations, combine entrance and exit effects, apply creative filters, and save reusable presets—all from one workspace.
-
-**Designed by Once Freaky**
-
 ---
 
-## Interface Preview
+## Preview
 
-### Path Editor & Main Workspace
+### Main Interface & Path Editor
 
-Create and customize motion paths using Pen, Curvature, Pencil, and built-in Shapes tools.
+Create and edit motion paths using a variety of tools.
 
 ![OnceMotion Path Editor](OnceMotion-Preview-01.png)
 
-### Creative Filters
+### Effects & Filters
 
-Enhance your typography with CC Light Sweep, Deep Glow, Text Background, and Glassmorphism.
+Includes effects such as CC Light Sweep, Deep Glow, Text Background, and Glassmorphism.
 
-![OnceMotion Creative Filters](OnceMotion-Preview-02.png)
+![OnceMotion Effects](OnceMotion-Preview-02.png)
 
-### Keyframe Animation
+### Animation
 
-Animate supported properties with individual keyframes and customizable easing options.
+Adjust and control text animations.
 
-![OnceMotion Keyframe Controls](OnceMotion-Preview-03.png)
+![OnceMotion Animation](OnceMotion-Preview-03.png)
 
 ---
 
 ## Features
 
-### Text & Typography
-- Select fonts installed on your Windows system.
-- Adjust font size, color, tracking, and alignment.
-- Apply different colors to individual words.
-- Support for Persian and English text, including right-to-left text handling and Persian/Arabic character shaping.
+**Path Editor**
 
-### Path Editor
-- Create custom paths using Pen, Curvature, and Pencil tools.
-- Generate paths using built-in shapes.
-- Edit anchor points and Bezier handles.
-- Smooth, convert, delete, reverse, clear, rotate, and resize paths.
-- Animate text along custom paths or display it as regular centered text.
+- Create paths using Pen, Curvature, Pencil, and Shapes tools.
+- Edit Bezier points and handles.
+- Rotate, resize, and reverse paths.
 
-### Animation Controls
-- Combine independent entrance and exit animations.
-- 8 built-in entrance presets.
-- 8 built-in exit presets.
-- Adjust animation speed, duration, direction, start and end positions.
-- Reverse and loop animation behavior.
-- Apply different easing options.
+**Animation**
 
-### Creative Filters
+- Create and combine entrance and exit animations.
+- Adjust speed, duration, direction, and position.
+- Supports Reverse, Loop, and various Easing options.
 
-Available visual effects:
+**Effects**
 
-- **CC Light Sweep**
-- **Deep Glow**
-- **Text Background**
-- **Glassmorphism**
+- CC Light Sweep
+- Deep Glow
+- Text Background
+- Glassmorphism
 
-Filter settings are rendered into the exported frames and can be saved with presets.
+**Preset Library**
 
-*Note: Glassmorphism creates a translucent overlay. It does not blur the footage behind it.*
-
-### Keyframe Animation
-
-Create keyframes for supported properties:
-
-- Opacity
-- Scale
-- Rotation
-- Position X / Y
-- Blur
-- Path Position
-- Supported effect properties
-
-Available easing options:
-
-- Linear
-- Smooth
-- Ease In
-- Ease Out
-- Hold
-
-### Preset Library
-- Browse built-in presets.
 - Save and delete custom presets.
-- Import and export OnceMotion preset files.
-- Inspect supported Premiere `.prfpset` files.
+- Import and export OnceMotion presets.
+- Read and analyze Premiere Pro `.prfpset` files.
 
-*Premiere preset import limitation: The importer maps recognized effect names to approximate OnceMotion presets. Original keyframe values and curves are not converted.*
+**Additional Tools**
 
-### Preview & Workflow
-- Preview animations inside the panel.
-- Customize preview size and background.
-- Show or hide motion path guides.
-- Use full-screen preview with playback and scrubbing.
-- Undo and redo recent changes.
-- Apply rendered animations directly to the Premiere Pro timeline.
+- Full-screen animation preview.
+- Show or hide path guides.
+- Undo and Redo.
+- Export rendered output directly to the Premiere Pro timeline.
 
 ---
 
-## How Rendering Works
+## Export & Timeline
 
-OnceMotion renders animations as a sequence of transparent PNG frames using the active sequence's dimensions and frame rate.
+Animations are rendered as transparent PNG sequences matching the active sequence settings and placed on the timeline at the current Playhead position.
 
-Premiere Pro then imports the image sequence and places it on the first available video track above the footage at the current playhead position.
-
-**Important:** The final output is a rendered image sequence, not a native editable text layer.
-
-The panel preview is an in-panel guide and does not create a live text layer in Premiere Pro's Program Monitor.
-
-To modify an animation after applying it, update the settings and apply it again. Remove the previous rendered clip if it is no longer needed.
-
-Your original footage and audio are not modified by this workflow.
-
----
-
-## Requirements
-
-- Adobe Premiere Pro 2019 (13.0) or newer
-- CEP 9.0 or newer
-- Windows 10 or Windows 11
+**Note:** The final output consists of rendered images, so the text cannot be edited in Premiere Pro. The original video and audio remain unchanged.
 
 ---
 
 ## Installation
 
-The ZXP package may be unsigned. If your ZXP installer rejects it, use a trusted signing workflow or install the extension manually.
+### Method 1: Install Using ZXP Installer
 
-### Manual Installation (Windows)
+1. Download and install [ZXP Installer](https://aescripts.com/learn/zxp-installer/).
 
-1. Close Adobe Premiere Pro.
-2. Copy the extracted `OnceMotion` extension folder to:
+2. Open `OnceMotion.zxp` with ZXP Installer or drag and drop it into the application window.
 
-   `%APPDATA%\Adobe\CEP\extensions\`
+3. Once installation is complete, launch Premiere Pro.
 
-3. Enable unsigned CEP extensions by setting the `PlayerDebugMode` string value to `1` under the appropriate Adobe CSXS registry version, such as:
+4. Open the plugin from:
 
-   `HKEY_CURRENT_USER\Software\Adobe\CSXS.11`
+**Window → Extensions → OnceMotion**
 
-   or `.12`.
+### Method 2: Manual Installation
 
-4. Restart Adobe Premiere Pro.
-5. Open:
+1. Close Premiere Pro.
 
-   **Window → Extensions → OnceMotion**
+2. Copy the `OnceMotion` folder to:
 
-Only enable unsigned extensions when you trust the package and understand the security implications.
+`%APPDATA%\Adobe\CEP\extensions\`
+
+3. Set the `PlayerDebugMode` value to `1` in the Windows Registry.
+
+Example registry path:
+
+`HKEY_CURRENT_USER\Software\Adobe\CSXS.11`
+
+Or version `.12`.
+
+4. Launch Premiere Pro and open the plugin using the menu path above.
 
 ---
 
 ## Preset Storage
 
-Personal presets are stored in the user's OnceMotion data directory in:
-
-`user-presets.json`
-
-Use the panel's Import and Export controls to transfer presets between systems.
+Custom presets are stored in the `user-presets.json` file. Use Import and Export to transfer them to another system.
 
 ---
 
 ## Version
 
-**Current documented version: 1.5.1**
-
----
-
-## Known Limitations
-
-- Timeline output is a transparent PNG image sequence, not editable text.
-- Glassmorphism cannot blur the footage behind the transparent overlay.
-- `.prfpset` import is an approximate mapping by effect name; original keyframe values and curves are not converted.
-- Premiere Pro integration and installer behavior may vary between systems.
-
-Test the extension in your own Premiere Pro environment before using it in production projects.
-
----
-
-## Credits
-
-Created and designed by **Once Freaky**.
-
-<p align="center">
-  <a href="README.fa.md">Read this documentation in Persian 🇮🇷</a>
-</p>
+**OnceMotion 1.0.0**
