@@ -1,6 +1,6 @@
  <p align="center">
   **OnceMotion**<br>
-  *پلاگین انیمیشن متن برای Adobe Premiere Pro*
+  *پلاگین انیمیشن متن برای پریمیر*
 </p>
 
 <p align="center">
