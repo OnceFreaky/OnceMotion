@@ -1,18 +1,18 @@
-&#x20;\<p align="center">
-&#x20; \*\*OnceMotion\*\*\<br>
-&#x20; \*پلاگین انیمیشن متن برای Adobe Premiere Pro\*
-\</p>
+ <p align="center">
+  **OnceMotion**<br>
+  *پلاگین انیمیشن متن برای Adobe Premiere Pro*
+</p>
 
-\<p align="center">
-&#x20; 🇮🇷 فارسی · \<a href="README.md">🇬🇧 English\</a>
-\</p>
+<p align="center">
+  🇮🇷 فارسی · <a href="README.md">🇬🇧 English</a>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Windows-555555](https://img.shields.io/badge/Platform-Windows-555555)" alt="Windows">
-&#x20; \<img src="[https://img.shields.io/badge/Adobe-Premiere%20Pro-9999FF](https://img.shields.io/badge/Adobe-Premiere%20Pro-9999FF)" alt="Premiere Pro">
-&#x20; \<img src="[https://img.shields.io/badge/Version-1.5.1-D9B43B](https://img.shields.io/badge/Version-1.5.1-D9B43B)" alt="Version">
-&#x20; \<img src="[https://img.shields.io/badge/Extension-CEP-333333](https://img.shields.io/badge/Extension-CEP-333333)" alt="CEP">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Windows-555555" alt="Windows">
+  <img src="https://img.shields.io/badge/Adobe-Premiere%20Pro-9999FF" alt="Premiere Pro">
+  <img src="https://img.shields.io/badge/Version-1.5.1-D9B43B" alt="Version">
+  <img src="https://img.shields.io/badge/Extension-CEP-333333" alt="CEP">
+</p>
 
 ---
 
@@ -22,19 +22,19 @@
 
 طراحی و ویرایش مسیرهای حرکتی با ابزارهای مختلف.
 
-
+![ویرایشگر مسیر OnceMotion](OnceMotion-Preview-01.png)
 
 ### افکت‌ها و فیلترها
 
 افکت‌هایی مثل CC Light Sweep، Deep Glow، Text Background و Glassmorphism.
 
-
+![افکت‌های OnceMotion](OnceMotion-Preview-02.png)
 
 ### انیمیشن
 
 تنظیم و کنترل انیمیشن متن.
 
-
+![انیمیشن OnceMotion](OnceMotion-Preview-03.png)
 
 ---
 
